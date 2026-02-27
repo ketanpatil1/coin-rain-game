@@ -65,15 +65,15 @@ class CoinRain:
         self.main_loop()
 
     def load_images(self):
-        self.robot_img = pygame.image.load("./robot.png")
+        self.robot_img = pygame.image.load("./images/robot.png")
         self.robot_width = self.robot_img.get_width()
         self.robot_height = self.robot_img.get_height()
 
-        self.coin_img = pygame.image.load("./coin.png")
+        self.coin_img = pygame.image.load("./images/coin.png")
         self.coin_width = self.coin_img.get_width()
         self.coin_height = self.coin_img.get_height()
 
-        self.monster_img = pygame.image.load("./monster.png")
+        self.monster_img = pygame.image.load("./images/monster.png")
         self.monster_width = self.monster_img.get_width()
         self.monster_height = self.monster_img.get_height()
 
